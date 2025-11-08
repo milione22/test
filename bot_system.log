@@ -1,0 +1,28 @@
+2025-11-08 14:39:24,823 - telethon.crypto.libssl - INFO - Failed to load SSL library: <class 'OSError'> (no library called "ssl" found)
+2025-11-08 14:39:24,829 - telethon.crypto.aes - INFO - cryptg module not installed and libssl not found, falling back to (slower) Python encryption
+2025-11-08 14:39:27,872 - telegram.ext.Application - INFO - Application started
+2025-11-08 14:39:28,834 - telethon.crypto.libssl - INFO - Failed to load SSL library: <class 'OSError'> (no library called "ssl" found)
+2025-11-08 14:39:28,835 - telethon.crypto.aes - INFO - cryptg module not installed and libssl not found, falling back to (slower) Python encryption
+2025-11-08 14:39:30,269 - userbot - INFO - ✅ UserBot уже авторизован как: Дмитрий (@medvedmitry)
+2025-11-08 14:40:29,733 - main_bot - INFO - 🤖 Бот добавлен в группу -5081190165 пользователем 8262248895
+2025-11-08 14:40:30,489 - main_bot - INFO - 🕐 Попытка 1: Бот еще не администратор в чате -5081190165
+2025-11-08 14:40:32,595 - main_bot - INFO - 🕐 Попытка 2: Бот еще не администратор в чате -5081190165
+2025-11-08 14:40:34,707 - main_bot - INFO - ✅ Бот получил права администратора в чате -5081190165
+2025-11-08 14:40:35,580 - main_bot - INFO - 🔗 Создана пригласительная ссылка для чата -5081190165: https://t.me/+Y1oJ_VhB1Bs3NWMx
+2025-11-08 14:40:35,590 - main_bot - INFO - 📝 Группа test добавлена в очередь (ID: 7)
+2025-11-08 14:40:36,246 - main_bot - INFO - 🌐 Веб-проверка: latest_id=100, oldest_id=1, diff=99, passed=True
+2025-11-08 14:40:36,457 - main_bot - INFO - ⏳ Ожидаю UserBot для группы -5081190165
+2025-11-08 14:40:36,457 - main_bot - INFO - ⏳ Ожидаю завершения UserBot проверки для группы -5081190165
+2025-11-08 14:40:40,734 - userbot - INFO - 🔄 Обрабатываем группу: test
+2025-11-08 14:40:40,748 - userbot - INFO - 🔄 Пытаюсь присоединиться к группе: https://t.me/+Y1oJ_VhB1Bs3NWMx
+2025-11-08 14:40:40,861 - userbot - WARNING - Метод 1 не сработал: Cannot get entity from a channel (or group) that you are not part of. Join the group and retry
+2025-11-08 14:40:41,130 - userbot - INFO - ✅ Успешно присоединились (метод 2): https://t.me/+Y1oJ_VhB1Bs3NWMx
+2025-11-08 14:40:44,298 - userbot - INFO - 🔍 Ищу самое первое сообщение в группе...
+2025-11-08 14:40:44,422 - userbot - INFO - 📅 Дата создания из первого сообщения: 8.11.2025
+2025-11-08 14:40:44,649 - userbot - INFO - 🔍 Проверка импорта: статус=normal, saved_peer=0, imported_flag=0
+2025-11-08 14:40:45,011 - userbot - INFO - ✅ UserBot анализ завершен для test
+2025-11-08 14:40:45,029 - userbot - INFO - ✅ UserBot завершил проверку группы: test
+2025-11-08 14:40:46,491 - main_bot - INFO - ✅ UserBot завершил проверку группы -5081190165
+2025-11-08 14:40:47,411 - main_bot - INFO - ✅ Полная проверка группы test завершена
+2025-11-08 14:40:47,518 - userbot - INFO - ✅ Успешно вышел из группы (метод 1): -5081190165
+2025-11-08 14:40:47,519 - userbot - INFO - ✅ UserBot вышел из группы после проверки: test
